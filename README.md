@@ -1,6 +1,6 @@
-# URLBot 🚀
+# ELIO 🚀
 
-URLBot is an AI-powered Retrieval-Augmented Generation (RAG) chatbot that transforms any website into an interactive knowledge base. Simply provide a URL, and the application scrapes the website, processes its content, stores semantic embeddings, and allows users to chat with the extracted information using Google Gemini AI.
+ELIO is an AI-powered Retrieval-Augmented Generation (RAG) chatbot that transforms any website into an interactive knowledge base. Simply provide a URL, and the application scrapes the website, processes its content, stores semantic embeddings, and allows users to chat with the extracted information using Google Gemini AI.
 
 ## ✨ Features
 
